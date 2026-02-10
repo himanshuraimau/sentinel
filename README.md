@@ -1,36 +1,59 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SENTINEL - AI-Powered MCP Security Guardian
 
-## Getting Started
+> Multi-agent cybersecurity system that autonomously monitors, detects, and remediates security vulnerabilities in AI coding assistants and Model Context Protocol (MCP) servers.
 
-First, run the development server:
+## 🎯 What is SENTINEL?
+
+SENTINEL protects the MCP ecosystem (437,000+ installations) from critical vulnerabilities like CVE-2025-6514, prompt injection attacks, and command injection exploits using AI SDK-powered agents and Claude Sonnet 4.
+
+## 🚀 Tech Stack
+
+- **Framework**: Next.js 15 (App Router) + React 19
+- **AI Agents**: AI SDK (Vercel) with Claude Sonnet 4
+- **Styling**: Tailwind CSS
+- **Database**: Vercel Postgres + pgvector
+- **Deployment**: Vercel
+
+## 🏃 Quick Start
 
 ```bash
+# Install dependencies
+npm install
+
+# Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to see the dashboard.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📁 Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+sentinel/
+├── app/
+│   ├── page.tsx              # Landing page
+│   ├── dashboard/            # Security dashboard
+│   └── api/                  # API routes for agents
+├── lib/
+│   ├── agents/               # AI agent orchestration
+│   └── types.ts              # TypeScript definitions
+└── plan.md                   # Detailed architecture
+```
 
-## Learn More
+## 🤖 Features
 
-To learn more about Next.js, take a look at the following resources:
+- **Real-time MCP Monitoring**: Detects CVE-2025-6514 command injection
+- **Multi-Agent System**: Scanner, Threat Intel, Injection Detector, Remediation, Reporting agents
+- **Auto-Remediation**: AI-powered patch generation with Claude Sonnet 4
+- **Live Dashboard**: Real-time vulnerability tracking and alerts
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🔒 Security Coverage
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Command Injection (CVE-2025-6514)
+- Prompt Injection Detection
+- MCP Protocol Validation
+- Supply Chain Security
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Built with AI SDK + Next.js | Powered by Claude Sonnet 4
